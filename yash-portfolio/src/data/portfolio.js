@@ -1,57 +1,72 @@
 export const profile = {
     name: "Yash Rathod",
-    // title: "Software Engineering Intern",
+    title: "Software Engineering Intern",
+    phone: "7021847076",
     email: "yashgrathod19@gmail.com",
-    linkedin: "https://in.linkedin.com/in/yash-rathod1909",
+    linkedin: "https://linkedin.com/in/yash-rathod1909",
     github: "https://github.com/yashgrathod",
     education: {
         degree: "Bachelor of Technology in Computer Engineering",
-        college: "Mumbai University",
+        college: "University of Mumbai",
         duration: "2023 - 2027",
-        cgpa: "9.29"
+        cgpa: "9.39"
     },
-    about: "Passionate software engineering intern with a strong foundation in AI/ML, full-stack development, and cloud technologies. Currently pursuing B.Tech in Computer Engineering with a CGPA of 9.29. Experienced in building scalable applications and actively participating in hackathons.",
-    strengths: [
-        "Problem Solving",
-        "Self-Learning",
-        "Presentation Skills",
-        "Adaptability",
-        "Teamwork"
-    ],
-    careerInterests: "Interested in AI/ML, Cloud Computing, Cybersecurity, and Software Engineering. Passionate about building innovative solutions that make a real-world impact."
+    about: "Software engineering intern with hands-on experience across AI/ML, full-stack development, and cloud technologies. I enjoy building polished interfaces, connecting them to real workflows, and shipping solutions that feel useful from day one."
 };
 
 export const skills = {
     technical: [
         { name: "Python", level: 90 },
-        { name: "JavaScript", level: 85 },
+        { name: "JavaScript", level: 88 },
+        { name: "TypeScript", level: 82 },
         { name: "C/C++", level: 80 },
-        { name: "HTML5", level: 90 },
-        { name: "CSS3", level: 90 },
-        { name: "SQL", level: 75 }
+        { name: "SQL", level: 78 }
     ],
     tools: [
-        "VS Code",
         "Git & GitHub",
+        "VS Code",
         "Figma",
-        "Canva",
         "Jira",
         "AWS",
+        "Vercel",
         "TensorFlow",
-        "Node.js"
+        "Node.js",
+        "WordPress",
+        "Elementor"
+    ],
+    frontendWeb: [
+        "React",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "WordPress",
+        "Elementor"
     ],
     libraries: [
         "C++ STL",
         "Python Libraries",
         "TensorFlow"
     ],
-    databases: [
-        "Relational Database (mySQL)",
-        "AWS"
+    backendApis: [
+        "Node.js",
+        "FastAPI",
+        "REST APIs"
+    ],
+    databasesCloud: [
+        "MySQL",
+        "SQLite",
+        "PostgreSQL",
+        "AWS (EC2, S3, RDS, IAM, VPC)",
+        "Vercel"
+    ],
+    aiMl: [
+        "TensorFlow",
+        "LSTM Networks",
+        "MediaPipe"
     ],
     softSkills: [
         "Problem Solving",
-        "Self-Learning",
+        "Self-learning",
         "Presentation",
         "Adaptability",
         "Teamwork"
@@ -65,93 +80,122 @@ export const skills = {
     relevantCourses: [
         "Data Structures & Algorithms",
         "Operating Systems",
-        "Object Oriented Programming",
-        "Database Management Systems",
+        "Database Management System",
         "Software Engineering",
         "Cloud Computing",
         "Computer Networks",
-        "Internet of Things"
+        "Internet of Things",
+        "Artificial Intelligence & Neural Networks"
     ]
 };
 
 export const internships = [
     {
-        company: "Google AI-ML Virtual Internship Program",
-        organization: "AICTE EduSkills (Govt. of India Initiative)",
-        duration: "May - July 2024",
-        mode: "Online",
-        role: "AI/ML Intern",
-        description: "Completed a mentor-guided AI/ML program, covering core concepts like supervised learning and neural networks.",
-        learnings: [
-            "Gained practical experience in data preprocessing, model training, and evaluation through guided labs",
-            "Developed a foundational understanding of key performance metrics for AI/ML models"
+        company: "NutroSoul",
+        duration: "January 2026 - June 2026",
+        role: "Web Development Intern",
+        website: "http://nutrosoul.com",
+        description: "Engineered and optimized a custom startup website from scratch, applying custom frontend solutions and technical SEO strategies to meet strict clinical UI/UX standards.",
+        stack: ["WordPress", "Elementor", "HTML", "CSS", "JavaScript", "SEO"],
+        highlights: [
+            "Engineered a custom startup website from scratch utilizing WordPress and Elementor, integrating custom HTML, CSS, and JavaScript to bypass standard theme constraints and execute specific functional requirements.",
+            "Optimized live-site performance and responsive design, proactively resolving complex layout errors and refining the digital brand aesthetic to align with strict clinical UI/UX standards.",
+            "Implemented comprehensive technical and on-page SEO strategies, improving site architecture, page load speeds, and overall search engine visibility to enhance organic reach."
         ]
     }
 ];
 
 export const projects = [
     {
-        title: "Scrap Management System",
-        techStack: ["Python", "SQLite", "HTML"],
-        teamSize: "Individual",
-        description: "Desktop application engineered for role-based scrap management, enabling service providers and clients to coordinate pickup requests through a centralized platform.",
+        id: "finguard",
+        title: "FinGuard - AI Orchestration Platform",
+        techStack: ["Next.js", "React", "TypeScript", "REST APIs", "GitHub"],
+        teamSize: "4 Member Team",
+        description: "AI-orchestrated financial platform built collaboratively with a robust adversarial engine for automated decision-making and human review workflows.",
         features: [
-            "Client-side scheduling & provider-side request management workflows",
-            "Real-time order status tracking with automated profit calculation",
-            "Map visualization for pickup locations"
+            "Developed an AI-orchestrated financial platform collaboratively within a 4-member team, featuring a robust adversarial engine for automated decision-making.",
+            "Designed and implemented the comprehensive Next.js frontend architecture, including data-dense dashboards, decision logs, and a human-in-the-loop review queue.",
+            "Integrated REST API clients to connect the user interface with the backend database, ensuring seamless data flow and a professional, modern aesthetic."
         ],
-        additionalTech: "Python, SQLite, HTML for map visualization",
-        link: "https://github.com/yashgrathod/Scrap-Management-System"
+        link: "https://github.com/SimonRiley0-7/ai-orchestration-platform"
     },
     {
-        title: "Cloud Video Streaming Platform",
-        techStack: ["Node.js", "AWS", "React"],
-        teamSize: "Team",
-        description: "YouTube-inspired full-stack video streaming platform supporting uploads, streaming, likes, comments, and subscriptions with cloud infrastructure.",
+        id: "sprintgrid",
+        title: "SprintGrid - Real-Time Scrum Workspace",
+        techStack: ["Next.js", "PostgreSQL", "WebSockets", "HTML", "CSS", "JavaScript"],
+        teamSize: "Individual",
+        description: "Collaborative project management platform featuring interactive draggable timeline views and strict role-based access control across Admin, Subadmin, and Member roles.",
         features: [
-            "Integrated AWS EC2, S3, RDS, IAM, VPC for cloud workflows",
-            "Responsive video player with streaming optimization",
-            "User engagement increased by 10% through improved UX"
+            "Developed a collaborative project management platform featuring interactive, draggable timeline views and strict role-based access control (Admin, Subadmin, Member).",
+            "Integrated WebSockets to synchronize project states and task progress instantly across clients, eliminating the need for manual refreshes and improving workflow efficiency.",
+            "Built a production-grade Kanban board with task dependencies, blocker flags, and a real-time Gantt timeline with resizable handles."
         ],
-        additionalTech: "HTML, CSS, JavaScript, Node.js, AWS",
+        link: "https://github.com/yashgrathod/SprintGrid"
+    },
+    {
+        id: "streaming",
+        title: "YouTube Inspired Cloud-Based Video Streaming Platform",
+        techStack: ["Node.js", "AWS", "JavaScript"],
+        teamSize: "Team",
+        description: "Full-stack video streaming platform supporting uploads, playback, likes, comments, and subscriptions through cloud-backed infrastructure.",
+        features: [
+            "Built uploads, streaming, likes, comments, and subscription flows for a YouTube-style user experience.",
+            "Integrated AWS EC2, S3, RDS, IAM, and VPC to power storage, streaming, and infrastructure workflows.",
+            "Improved responsiveness and contributed to a 10% increase in engagement through better product performance."
+        ],
         link: "https://github.com/yashgrathod/Youtube-Clone"
     },
     {
+        id: "recognizer",
         title: "AI Object Recognizer",
-        techStack: ["TensorFlow", "JavaScript", "MobileNet"],
+        techStack: ["TensorFlow.js", "JavaScript", "MobileNet", "Teachable Machine"],
         teamSize: "Individual",
-        description: "Real-time browser-based image classification web application for identifying multiple everyday objects from images using neural networks.",
+        description: "Real-time browser-based image classification application for identifying multiple everyday objects from images using a dual neural network architecture.",
         features: [
-            "Dual neural network architecture with Hard Negative Mining",
-            "Achieved 93% accuracy on custom object classes",
-            "Built with TensorFlow.js and MobileNet for in-browser inference"
+            "Deployed a real-time browser-based image classification web application for identifying multiple everyday objects from images.",
+            "Designed and implemented a dual neural network architecture with Hard Negative Mining, reducing false positives.",
+            "Built with TensorFlow.js, MobileNet, and Teachable Machine, then deployed on Vercel."
         ],
-        additionalTech: "TensorFlow.js, MobileNet, Teachable Machine",
         deployed: "Deployed on Vercel",
         demoUrl: "https://ai-object-recognition.vercel.app/",
         link: "https://github.com/yashgrathod/Object-Recognition-using-AI-"
     },
     {
+        id: "scrap",
+        title: "Scrap Management System",
+        techStack: ["Python", "SQLite", "HTML"],
+        teamSize: "Individual",
+        description: "Desktop application engineered for role-based scrap management, enabling service providers and clients to coordinate pickup requests through a centralized platform.",
+        features: [
+            "Client-side scheduling and provider-side request management workflows.",
+            "Real-time order status tracking with automated profit calculation.",
+            "Map visualization for pickup locations."
+        ],
+        link: "https://github.com/yashgrathod/Scrap-Management-System"
+    },
+    {
+        id: "figma",
         title: "UI/UX Designs (Figma)",
         techStack: ["Figma", "UI/UX"],
         teamSize: "Individual",
-        description: "Collection of mobile and web interface designs focusing on user-centric experiences and visually appealing modern aesthetics.",
+        description: "Collection of mobile and web interface designs focused on user-centric experiences and clean modern aesthetics.",
         features: [
-            "Responsive designs for web and mobile platforms",
-            "Implemented modern UI patterns and best practices",
-            "User research and wireframing workflows"
+            "Responsive designs for web and mobile platforms.",
+            "Implemented modern UI patterns and best practices.",
+            "User research, layout exploration, and wireframing workflows."
         ],
         link: "https://github.com/yashgrathod/Figma"
     },
     {
+        id: "pasta",
         title: "Pasta Mania",
         techStack: ["HTML", "CSS", "JavaScript"],
         teamSize: "Individual",
-        description: "A beautifully designed web application showcasing pasta recipes with an interactive and engaging user interface.",
+        description: "A recipe-driven web experience with an interactive interface, strong visual styling, and responsive layout behavior.",
         features: [
-            "Interactive recipe browsing experience",
-            "Responsive design for all screen sizes",
-            "Modern visual design with smooth animations"
+            "Interactive recipe browsing experience.",
+            "Responsive design for all screen sizes.",
+            "Modern visual design with smooth animations."
         ],
         deployed: "Deployed on Vercel",
         demoUrl: "https://pasta-mania.vercel.app/",
@@ -161,25 +205,82 @@ export const projects = [
 
 export const hackathons = [
     {
-        name: "Deepblue Season 11 Hackathon 2025",
-        date: "December 2025",
-        achievement: "Cleared 1st round and shortlisted for project development",
-        problemStatement: "Bridging Communication Gaps for the Hearing Impaired in India",
-        status: "Shortlisted"
+        name: "Mastek Deepblue Season 11 Hackathon 2025",
+        date: "September 2025 - December 2025",
+        achievement: "Reached the Semifinal stage, engineering a real-time ISL translation solution that tracks dynamic gestures and resolves complex visual edge cases.",
+        summary: "Engineered a real-time ISL translation mobile app, training a custom LSTM model via Kaggle datasets and integrating MediaPipe with live webcam feeds to track dynamic gestures and resolve complex visual edge cases.",
+        status: "Semifinalist",
+        stack: ["LSTM", "MediaPipe", "Kaggle Datasets", "Mobile"],
+        projectLink: "https://github.com/Dhruv-Ghanchi/Deep-Blue-ISL-Translation"
     },
     {
-        name: "Smart India Hackathon 2024",
-        date: "August 2024",
-        achievement: "Qualified through internal Software Category hackathon round",
-        problemStatement: "Development of a fast and optimized algorithm for ship routing",
-        status: "Qualified"
+        name: "ByteCamp 2026",
+        date: "March 2026",
+        achievement: "Built a GenAI-assisted dependency analyzer and custom VS Code extension in a 24-hour sprint, automating pull requests and risk assessment under tight event deadlines.",
+        summary: "Engineered a GenAI-assisted dependency analyzer and custom VS Code extension in 24 hours using FastAPI and React Flow, mapping cross-layer architectures (SQL, APIs, JS/TS) to simulate deployment impact, assess risk scores, and automate pull requests.",
+        status: "24-Hour Build",
+        stack: ["FastAPI", "React Flow", "VS Code Extension", "GenAI"],
+        projectLink: "https://github.com/Dhruv-Ghanchi/IronMind"
     },
     {
-        name: "Parikshak Code-a-thon Hackathon",
-        date: "August 2024",
-        achievement: "Solved competitive programming problems",
-        problemStatement: "Backtracking and DP under timed conditions",
-        status: "Participated"
+        name: "Neural Nexus 2026",
+        date: "April 2026",
+        achievement: "Reached the Finalist stage for engineering a predictive live vehicle tracking and road-snapping simulation with edge computing optimizations.",
+        summary: "Engineered a predictive live vehicle tracking and road-snapping simulation, leveraging edge computing to optimize real-time data routing and accurate telemetry visualization.",
+        status: "Finalist",
+        stack: ["Edge Computing", "Telemetry", "Road Snapping", "Real-Time"],
+        projectLink: "https://github.com/Romil157/VayuRoute-Edge"
+    }
+];
+
+export const journey = [
+    {
+        year: "2023",
+        title: "Started B.Tech in Computer Engineering",
+        description: "Began my journey at University of Mumbai, building a strong foundation across algorithms, systems, and software engineering.",
+        type: "education"
+    },
+    {
+        year: "2024",
+        title: "Google AI-ML Virtual Internship",
+        description: "Completed a mentor-guided AI/ML program covering supervised learning and neural networks through Google's virtual internship program.",
+        type: "work"
+    },
+    {
+        year: "2024",
+        title: "Smart India Hackathon",
+        description: "Qualified through the internal Software Category hackathon round at the college level.",
+        type: "achievement"
+    },
+    {
+        year: "2025",
+        title: "Built AI Object Recognizer",
+        description: "Shipped a browser-based object classifier with a custom dual neural network setup and Hard Negative Mining, achieving 95% accuracy.",
+        type: "project"
+    },
+    {
+        year: "2025",
+        title: "Mastek Deepblue Season 11",
+        description: "Reached the semifinal stage with a real-time ISL translation mobile app powered by a custom LSTM model and MediaPipe.",
+        type: "achievement"
+    },
+    {
+        year: "2026",
+        title: "Web Development Intern at NutroSoul",
+        description: "Built and optimized a custom WordPress website with performance, responsive design, and comprehensive SEO improvements.",
+        type: "work"
+    },
+    {
+        year: "2026",
+        title: "Built FinGuard & SprintGrid",
+        description: "Delivered FinGuard's complete Next.js frontend for AI-driven financial workflows and built SprintGrid, a real-time collaborative scrum workspace with WebSockets and RBAC.",
+        type: "project"
+    },
+    {
+        year: "2026",
+        title: "ByteCamp & Neural Nexus",
+        description: "Built fast-moving hackathon products across GenAI dependency intelligence (ByteCamp finalist) and live vehicle tracking with edge computing (Neural Nexus finalist).",
+        type: "milestone"
     }
 ];
 
@@ -187,13 +288,27 @@ export const achievements = [
     {
         title: "Ninja Dominator on Code360",
         platform: "Coding Ninjas by Naukri",
-        description: "Achieved a top-tier rank on the platform",
+        description: "Reached the Ninja Dominator level through consistent DSA practice and competitive coding performance.",
         icon: "trophy"
     },
     {
-        title: "Google Cloud Arcade December 2024",
+        title: "Google Cloud Arcade Advanced Milestone",
         platform: "Google Cloud",
-        description: "Reached Advanced Milestone (August - December 2024)",
+        description: "Reached the Advanced Milestone during the August to December 2024 Google Cloud Arcade season.",
         icon: "cloud"
+    },
+    {
+        title: "Featured in The Free Press Journal",
+        platform: "Pariksha Pe Charcha — January 2020",
+        description: "Featured after being selected for Pariksha Pe Charcha at Talkatora Stadium, among the 104 students from Maharashtra covered by FPJ.",
+        icon: "star",
+        link: "https://www.freepressjournal.in/mumbai/pariksha-pe-charcha-students-learn-ways-to-deal-with-exam-stress"
     }
+];
+
+export const achievementStats = [
+    { label: "Projects", value: "8+" },
+    { label: "Hackathons", value: "3" },
+    { label: "Academics", value: "9.39" },
+    { label: "Internship", value: "1" }
 ];

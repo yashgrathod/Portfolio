@@ -1,45 +1,103 @@
 import { motion } from 'framer-motion';
-import { Code, Wrench, Brain, Sparkles } from 'lucide-react';
+import { Brain, BookOpen, Code, Database, LayoutGrid, Server, Sparkles, Wrench } from 'lucide-react';
 import { skills } from '../data/portfolio';
 import {
-    DiPython,
-    DiJavascript1,
-    DiHtml5,
     DiCss3,
-    DiMysql,
-    DiVisualstudio,
     DiGithubBadge,
-    DiNodejsSmall
+    DiHtml5,
+    DiJavascript1,
+    DiMysql,
+    DiNodejsSmall,
+    DiPython,
+    DiVisualstudio
 } from 'react-icons/di';
-import { SiCplusplus, SiFigma, SiTensorflow, SiJira, SiCanva } from 'react-icons/si';
-import { FaAws } from 'react-icons/fa';
+import { FaAws, FaReact, FaWordpress } from 'react-icons/fa';
+import {
+    SiCplusplus,
+    SiFastapi,
+    SiFigma,
+    SiJira,
+    SiNextdotjs,
+    SiTensorflow,
+    SiTypescript,
+    SiVercel
+} from 'react-icons/si';
 
-const LanguageIcons = {
-    'Python': DiPython,
-    'JavaScript': DiJavascript1,
+const languageIcons = {
+    Python: DiPython,
+    JavaScript: DiJavascript1,
+    TypeScript: SiTypescript,
     'C/C++': SiCplusplus,
-    'HTML5': DiHtml5,
-    'CSS3': DiCss3,
-    'SQL': DiMysql
+    SQL: DiMysql
 };
 
-const ToolIcons = {
-    'VS Code': DiVisualstudio,
+const toolIcons = {
     'Git & GitHub': DiGithubBadge,
-    'Figma': SiFigma,
-    'Canva': SiCanva,
-    'Jira': SiJira,
-    'AWS': FaAws,
-    'TensorFlow': SiTensorflow,
-    'Node.js': DiNodejsSmall
+    'VS Code': DiVisualstudio,
+    Figma: SiFigma,
+    Jira: SiJira,
+    AWS: FaAws,
+    Vercel: SiVercel,
+    TensorFlow: SiTensorflow,
+    'Node.js': DiNodejsSmall,
+    WordPress: FaWordpress,
+    Elementor: LayoutGrid
 };
+
+const detailIcons = {
+    React: FaReact,
+    'Next.js': SiNextdotjs,
+    HTML5: DiHtml5,
+    CSS3: DiCss3,
+    WordPress: FaWordpress,
+    Elementor: LayoutGrid,
+    'Node.js': DiNodejsSmall,
+    FastAPI: SiFastapi,
+    'REST APIs': Server,
+    MySQL: DiMysql,
+    SQLite: Database,
+    'AWS (EC2, S3, RDS, IAM, VPC)': FaAws,
+    Vercel: SiVercel,
+    TensorFlow: SiTensorflow,
+    'LSTM Networks': Brain,
+    MediaPipe: Sparkles
+};
+
+function DetailGroup({ icon: Icon, title, items }) {
+    return (
+        <div>
+            <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
+                    <Icon className="w-5 h-5 text-yellow-300" />
+                </div>
+                <h3 className="text-lg font-bold text-white">{title}</h3>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
+                {items.map((item) => {
+                    const ItemIcon = detailIcons[item];
+
+                    return (
+                        <span
+                            key={item}
+                            className="skill-chip"
+                        >
+                            {ItemIcon && <ItemIcon className="w-4 h-4 text-yellow-300" />}
+                            {item}
+                        </span>
+                    );
+                })}
+            </div>
+        </div>
+    );
+}
 
 export default function Skills() {
-    const duplicatedLanguages = [...skills.technical, ...skills.technical, ...skills.technical, ...skills.technical];
-    const duplicatedTools = [...skills.tools, ...skills.tools, ...skills.tools, ...skills.tools];
+    const duplicatedLanguages = [...skills.technical, ...skills.technical, ...skills.technical];
+    const duplicatedTools = [...skills.tools, ...skills.tools, ...skills.tools];
 
     return (
-        <section id="skills" className="pt-24 pb-0 relative">
+        <section id="skills" className="relative">
             <div className="container mx-auto px-8">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -47,9 +105,10 @@ export default function Skills() {
                     viewport={{ once: true }}
                     className="text-center mb-16"
                 >
+
                     <h2 className="section-title mx-auto">Skills & Expertise</h2>
-                    <p className="text-gray-400 mt-8 mb-12 w-full text-center">
-                        Technologies I work with and areas I'm passionate about
+                    <p className="text-gray-400 mt-8 mb-12 w-full text-center max-w-2xl mx-auto">
+                        A comprehensive overview of languages, frameworks, tools, and platforms used across production projects, internships, and hackathon builds.
                     </p>
                 </motion.div>
 
@@ -57,24 +116,24 @@ export default function Skills() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="mb-16"
+                    className="mb-8"
                 >
                     <div className="flex items-center gap-3 mb-4">
                         <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
-                            <Code className="w-5 h-5 text-yellow-400" />
+                            <Code className="w-5 h-5 text-yellow-300" />
                         </div>
                         <h3 className="text-lg font-bold text-white">Languages</h3>
                     </div>
                     <div className="marquee-container py-4">
                         <div className="flex gap-6 marquee-left" style={{ width: 'max-content' }}>
                             {duplicatedLanguages.map((skill, index) => {
-                                const IconComponent = LanguageIcons[skill.name];
+                                const IconComponent = languageIcons[skill.name];
                                 return (
                                     <div
                                         key={`lang-${skill.name}-${index}`}
-                                        className="flex items-center gap-3 px-6 py-3 glass-card bg-gradient-to-r from-yellow-500/10 to-transparent border border-yellow-500/20 rounded-xl whitespace-nowrap"
+                                        className="flex items-center gap-3 px-6 py-4 glass-card border border-yellow-500/[0.15] rounded-2xl whitespace-nowrap bg-gradient-to-r from-yellow-500/10 to-transparent"
                                     >
-                                        {IconComponent ? <IconComponent className="w-6 h-6 text-yellow-400" /> : <span className="text-2xl">💡</span>}
+                                        {IconComponent ? <IconComponent className="w-6 h-6 text-yellow-300" /> : <Code className="w-6 h-6 text-yellow-300" />}
                                         <span className="text-white font-medium">{skill.name}</span>
                                     </div>
                                 );
@@ -88,24 +147,24 @@ export default function Skills() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.1 }}
-                    className="mb-28 pt-8"
+                    className="mb-12 pt-0"
                 >
                     <div className="flex items-center gap-3 mb-4">
                         <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
-                            <Wrench className="w-5 h-5 text-yellow-400" />
+                            <Wrench className="w-5 h-5 text-yellow-300" />
                         </div>
-                        <h3 className="text-lg font-bold text-white">Tools</h3>
+                        <h3 className="text-lg font-bold text-white">Tools & Platforms</h3>
                     </div>
                     <div className="marquee-container py-4">
                         <div className="flex gap-6 marquee-right" style={{ width: 'max-content' }}>
                             {duplicatedTools.map((tool, index) => {
-                                const IconComponent = ToolIcons[tool];
+                                const IconComponent = toolIcons[tool];
                                 return (
                                     <div
                                         key={`tool-${tool}-${index}`}
-                                        className="flex items-center gap-3 px-6 py-3 glass-card bg-gradient-to-r from-yellow-500/10 to-transparent border border-yellow-500/20 rounded-xl whitespace-nowrap"
+                                        className="flex items-center gap-3 px-6 py-4 glass-card border border-yellow-500/[0.15] rounded-2xl whitespace-nowrap bg-gradient-to-r from-yellow-500/10 to-transparent"
                                     >
-                                        {IconComponent ? <IconComponent className="w-6 h-6 text-yellow-400" /> : <span className="text-2xl">🔧</span>}
+                                        {IconComponent ? <IconComponent className="w-6 h-6 text-yellow-300" /> : <Wrench className="w-6 h-6 text-yellow-300" />}
                                         <span className="text-white font-medium">{tool}</span>
                                     </div>
                                 );
@@ -114,50 +173,27 @@ export default function Skills() {
                     </div>
                 </motion.div>
 
-                <div className="grid md:grid-cols-2 gap-10" style={{ marginTop: '4rem' }}>
-
+                <div className="grid md:grid-cols-2 gap-10" style={{ marginTop: '3rem' }}>
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="glass-card p-10 gap-8 h-full flex flex-col justify-between"
+                        className="glass-card p-10 flex flex-col gap-10"
                     >
-                        <div style={{ marginBottom: '25px' }}>
-                            <div className="flex items-center gap-3" style={{ marginBottom: '15px' }}>
-                                <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
-                                    <Brain className="w-5 h-5 text-yellow-400" />
-                                </div>
-                                <h3 className="text-lg font-bold text-white">Soft Skills</h3>
-                            </div>
-                            <div className="flex flex-wrap gap-4">
-                                {skills.softSkills.map((skill) => (
-                                    <span
-                                        key={skill}
-                                        className="text-sm text-gray-300 bg-zinc-800 border border-gray-600 rounded-lg hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-colors cursor-pointer"
-                                        style={{ padding: '5px' }}
-                                    >
-                                        {skill}
-                                    </span>
-                                ))}
-                            </div>
-                        </div>
+                        <DetailGroup icon={Code} title="Frontend & Web" items={skills.frontendWeb} />
+                        <DetailGroup icon={BookOpen} title="Libraries" items={skills.libraries} />
+                        <DetailGroup icon={Server} title="Backend & APIs" items={skills.backendApis} />
 
                         <div>
-                            <div className="flex items-center gap-3" style={{ marginBottom: '15px' }}>
+                            <div className="flex items-center gap-3 mb-4">
                                 <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
-                                    <Sparkles className="w-5 h-5 text-yellow-400" />
+                                    <Sparkles className="w-5 h-5 text-yellow-300" />
                                 </div>
                                 <h3 className="text-lg font-bold text-white">Interests</h3>
                             </div>
-                            <div className="flex flex-wrap gap-4">
+                            <div className="flex flex-wrap gap-3">
                                 {skills.learningInterests.map((interest) => (
-                                    <span
-                                        key={interest}
-                                        className="text-sm text-gray-300 bg-zinc-800 border border-gray-600 rounded-lg hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-colors cursor-pointer"
-                                        style={{ padding: '5px' }}
-                                    >
-                                        {interest}
-                                    </span>
+                                    <span key={interest} className="info-chip">{interest}</span>
                                 ))}
                             </div>
                         </div>
@@ -168,24 +204,35 @@ export default function Skills() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
-                        className="glass-card p-10 h-full flex flex-col"
+                        className="glass-card p-10 flex flex-col gap-10"
                     >
-                        <div className="flex items-center gap-3" style={{ marginBottom: '15px' }}>
-                            <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
-                                <Code className="w-5 h-5 text-yellow-400" />
+                        <DetailGroup icon={Database} title="Databases & Cloud" items={skills.databasesCloud} />
+                        <DetailGroup icon={Brain} title="AI & Machine Learning" items={skills.aiMl} />
+
+                        <div>
+                            <div className="flex items-center gap-3 mb-4">
+                                <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
+                                    <Wrench className="w-5 h-5 text-yellow-300" />
+                                </div>
+                                <h3 className="text-lg font-bold text-white">Soft Skills</h3>
                             </div>
-                            <h3 className="text-lg font-bold text-white">Relevant Coursework</h3>
-                        </div>
-                        <div className="flex flex-wrap gap-4 flex-grow content-between">
-                            {skills.relevantCourses.map((course) => (
-                                <span
-                                    key={course}
-                                    className="text-sm text-gray-300 bg-zinc-800 border border-gray-600 rounded-lg hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-colors cursor-pointer"
-                                    style={{ padding: '5px' }}
-                                >
-                                    {course}
-                                </span>
-                            ))}
+                            <div className="flex flex-wrap gap-3 mb-8">
+                                {skills.softSkills.map((skill) => (
+                                    <span key={skill} className="info-chip">{skill}</span>
+                                ))}
+                            </div>
+
+                            <div className="flex items-center gap-3 mb-4">
+                                <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
+                                    <Code className="w-5 h-5 text-yellow-300" />
+                                </div>
+                                <h3 className="text-lg font-bold text-white">Relevant Coursework</h3>
+                            </div>
+                            <div className="flex flex-wrap gap-3">
+                                {skills.relevantCourses.map((course) => (
+                                    <span key={course} className="info-chip">{course}</span>
+                                ))}
+                            </div>
                         </div>
                     </motion.div>
                 </div>
