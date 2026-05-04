@@ -299,7 +299,7 @@ export const achievements = [
     },
     {
         title: "Featured in The Free Press Journal",
-        platform: "Pariksha Pe Charcha — January 2020",
+        platform: "Pariksha Pe Charcha - January 2020",
         description: "Featured after being selected for Pariksha Pe Charcha at Talkatora Stadium, among the 104 students from Maharashtra covered by FPJ.",
         icon: "star",
         link: "https://www.freepressjournal.in/mumbai/pariksha-pe-charcha-students-learn-ways-to-deal-with-exam-stress"
