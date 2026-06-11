@@ -35,13 +35,13 @@ export default function Hackathons() {
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.08 }}
                             whileHover={{ y: -5 }}
-                            className="glass-card relative overflow-hidden group p-6 md:p-8 text-left"
+                            className="glass-card relative overflow-hidden group p-6 md:p-8 text-left flex flex-col"
                         >
                             <div className="absolute top-4 right-4 opacity-10 group-hover:opacity-20 transition-opacity">
                                 <Trophy className="w-20 h-20 text-yellow-300" />
                             </div>
 
-                            <div className="relative">
+                            <div className="relative flex flex-col flex-1">
                                 <div className="flex items-center gap-3 flex-wrap mb-4">
                                     <Trophy className="w-6 h-6 text-yellow-300" />
                                     <span className={`rounded-full text-sm font-medium border px-3 py-1.5 ${statusColors[hackathon.status] || statusColors['24-Hour Build']}`}>
@@ -73,22 +73,24 @@ export default function Hackathons() {
 
                                 <div className="flex flex-wrap gap-2.5 mb-6 mt-4">
                                     {hackathon.stack.map((item) => (
-                                        <span key={item} className="text-xs font-medium text-gray-200 bg-white/5 border border-white/10 rounded-full px-3 py-1.5 text-xs">
+                                        <span key={item} className="font-medium text-gray-200 bg-white/5 border border-white/10 rounded-full px-3 py-1.5 text-xs">
                                             {item}
                                         </span>
                                     ))}
                                 </div>
 
                                 {hackathon.projectLink && (
-                                    <a
-                                        href={hackathon.projectLink}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="project-link mt-6 inline-flex items-center gap-2 text-sm"
-                                    >
-                                        <ExternalLink className="w-4 h-4" />
-                                        View Project
-                                    </a>
+                                    <div className="mt-auto border-t border-yellow-500/10 pt-6 flex">
+                                        <a
+                                            href={hackathon.projectLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="project-link inline-flex items-center gap-2 text-sm"
+                                        >
+                                            <ExternalLink className="w-4 h-4" />
+                                            View Project
+                                        </a>
+                                    </div>
                                 )}
                             </div>
                         </motion.div>
