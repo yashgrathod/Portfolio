@@ -200,6 +200,36 @@ export const projects = [
         deployed: "Deployed on Vercel",
         demoUrl: "https://pasta-mania.vercel.app/",
         link: "https://github.com/yashgrathod/Pasta-Mania-by-Yash-Rathod"
+    },
+    {
+        id: "ticketr",
+        title: "TicketR - Customer Support CRM",
+        techStack: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS", "Recharts"],
+        teamSize: "Individual",
+        description: "Full-stack customer support ticketing CRM built on MERN, featuring role-based access control, real-time conversational notes, and analytics dashboards with intelligent data visualization.",
+        features: [
+            "Architected a MERN CRM with strict role-based access control, isolating Customer and Agent views via React Context.",
+            "Engineered an analytics dashboard with custom sorting algorithms and Recharts visualizations for efficient ticket triage.",
+            "Built a real-time conversational interface with auto-scroll and file attachments, secured by Helmet and Rate Limiting."
+        ],
+        deployed: "Deployed on Vercel",
+        demoUrl: "https://ticketryashrathod.vercel.app/",
+        link: "https://github.com/yashgrathod/TicketR"
+    },
+    {
+        id: "taraai",
+        title: "Tara AI - Finance Research Agent",
+        techStack: ["Mastra SDK", "TypeScript", "PostgreSQL", "Groq", "Node.js", "Express"],
+        teamSize: "Individual",
+        description: "AI-powered personal finance assistant orchestrated with the Mastra SDK, enabling natural-language queries over real PostgreSQL spending and investment data with zero-hallucination tool grounding.",
+        features: [
+            "Engineered an AI agent using the Mastra SDK and Groq LLM to handle complex natural-language financial queries.",
+            "Implemented an automated local Ollama fallback strategy to ensure resilient and uninterrupted model inference.",
+            "Designed expressive database tools that route queries directly to PostgreSQL for strict, hallucination-free data grounding."
+        ],
+        deployed: "Deployed on Vercel",
+        demoUrl: "https://tara-ai-weld.vercel.app",
+        link: "https://github.com/yashgrathod/Tara-AI"
     }
 ];
 

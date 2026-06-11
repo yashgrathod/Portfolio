@@ -9,6 +9,7 @@ import {
     Cloud,
     GitBranch,
     Globe,
+    Headset,
     KanbanSquare,
     LayoutGrid,
     MapPinned,
@@ -89,6 +90,26 @@ const artworkConfig = {
             { icon: ChefHat, text: 'Recipes' },
             { icon: PlayCircle, text: 'Motion' },
             { icon: Activity, text: 'Interactive' }
+        ]
+    },
+    ticketr: {
+        label: 'Support CRM',
+        icon: Headset,
+        gradient: 'from-cyan-400/[0.18] via-[#171717] to-[#090909]',
+        items: [
+            { icon: ShieldCheck, text: 'RBAC' },
+            { icon: BarChart3, text: 'Analytics' },
+            { icon: Users, text: 'Live Chat' }
+        ]
+    },
+    taraai: {
+        label: 'Finance Agent',
+        icon: BrainCircuit,
+        gradient: 'from-green-400/[0.18] via-[#171717] to-[#090909]',
+        items: [
+            { icon: Bot, text: 'Mastra SDK' },
+            { icon: Activity, text: 'Groq LLM' },
+            { icon: BarChart3, text: 'SQL Tools' }
         ]
     }
 };

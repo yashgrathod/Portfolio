@@ -16,7 +16,7 @@ export default function Projects() {
 
                     <h2 className="section-title mx-auto">Featured Projects</h2>
                     <p className="text-gray-400 mt-8 max-w-2xl text-center">
-                        A selection of builds across AI, full-stack web development, cloud infrastructure, and interactive experiences — each representing a real problem solved with clean engineering.
+                        A selection of builds across AI, full-stack web development, cloud infrastructure, and interactive experiences - each representing a real problem solved with clean engineering.
                     </p>
                 </motion.div>
 
